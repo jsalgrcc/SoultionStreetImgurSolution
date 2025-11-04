@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TroubleShootConsole", "TroubleShootConsole.csproj", "{B4D06599-8DAB-78E0-0E85-FBC938B43E72}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4D06599-8DAB-78E0-0E85-FBC938B43E72}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4D06599-8DAB-78E0-0E85-FBC938B43E72}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4D06599-8DAB-78E0-0E85-FBC938B43E72}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4D06599-8DAB-78E0-0E85-FBC938B43E72}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {532A6BC6-F6A5-4DFE-AD71-D2E8D1BABA46}
+	EndGlobalSection
+EndGlobal
